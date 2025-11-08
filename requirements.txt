@@ -1,0 +1,15 @@
+# === Core Backend ===
+fastapi
+uvicorn[standard]
+google-genai
+sentence-transformers
+scikit-learn
+python-dotenv
+requests
+beautifulsoup4
+
+# === Frontend ===
+streamlit
+
+# === Extras ===
+pydantic
